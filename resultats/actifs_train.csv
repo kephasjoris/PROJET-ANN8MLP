@@ -1,0 +1,13 @@
+Activation,Pas,setosa,versicolor,virginica
+ReLU,0.001,54,3,50
+ReLU,0.01,41,1,54
+ReLU,0.05,38,1,53
+ReLU,0.1,37,1,53
+Leaky ReLU,0.001,54,3,50
+Leaky ReLU,0.01,41,1,54
+Leaky ReLU,0.05,38,87,53
+Leaky ReLU,0.1,38,86,53
+ELU,0.001,72,96,70
+ELU,0.01,70,93,75
+ELU,0.05,70,94,75
+ELU,0.1,70,94,75
